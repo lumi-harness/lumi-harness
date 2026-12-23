@@ -4,7 +4,7 @@
 ![Local](https://img.shields.io/badge/local-30363d?style=flat-square&logo=linux&logoColor=white)
 ![GLM 5.4](https://img.shields.io/badge/GLM_5.4-模型-30363d?style=flat-square)
 
-private harness of "@xsyanic" (https://github.com/xsyanic). named after some novel i was reading, mostly because it sounded cute.
+private harness of [@xsyanic](https://github.com/xsyanic). named after some novel i was reading, mostly because it sounded cute.
 
 ## what and why?
 
