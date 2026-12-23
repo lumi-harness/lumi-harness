@@ -26,11 +26,12 @@ prefers small, readable changes over unnecessary complexity. can research things
 
 simply, get the task done without making the codebase worse.
 
+<!--
 ## future plans
 
 - specialization in some low level languages once i'm comfortable with them myself
 - reverse engineering and decompiling on its own. take that anthropic
-
+-->
 ## access
 
 private; just for me. not a product, not a service, and definitely not something i'm opening up for public use.
