@@ -1,8 +1,8 @@
 # lumi-harness
 
-![Private](https://img.shields.io/badge/private-30363d?style=flat-square)
-![Local](https://img.shields.io/badge/local-30363d?style=flat-square&logo=linux&logoColor=white)
-![GLM 5.4](https://img.shields.io/badge/GLM_5.4-模型-30363d?style=flat-square)
+[![Private](https://img.shields.io/badge/private-30363d?style=flat-square)](#access)
+[![Local](https://img.shields.io/badge/local-30363d?style=flat-square&logo=linux&logoColor=white)](#what-and-why)
+[![GLM 5.4](https://img.shields.io/badge/GLM_5.4-模型-30363d?style=flat-square)](https://z.ai/blog/glm-5.4)
 
 private harness of [@xsyanic](https://github.com/xsyanic). named after some novel i was reading, mostly because it sounded cute.
 
@@ -26,12 +26,6 @@ prefers small, readable changes over unnecessary complexity. can research things
 
 simply, get the task done without making the codebase worse.
 
-<!--
-## future plans
-
-- specialization in some low level languages once i'm comfortable with them myself
-- reverse engineering and decompiling on its own. take that anthropic
--->
 ## access
 
 private; just for me. not a product, not a service, and definitely not something i'm opening up for public use.
