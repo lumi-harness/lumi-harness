@@ -1,5 +1,7 @@
 # lumi-harness
 
+![Banner](banner.png)
+
 [![Private](https://img.shields.io/badge/private-30363d?style=flat-square)](#access)
 [![Local](https://img.shields.io/badge/local-30363d?style=flat-square&logo=linux&logoColor=white)](#what-and-why)
 [![GLM 5.4](https://img.shields.io/badge/GLM_5.4-模型-30363d?style=flat-square)](https://z.ai/blog/glm-5.4)
