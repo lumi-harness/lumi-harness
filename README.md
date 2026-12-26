@@ -10,7 +10,7 @@ private harness of [@xsyanic](https://github.com/xsyanic). named after some nove
 
 ## what and why?
 
-lumi is a fine-tuned version of GLM 5.4 running in my own private harness. it's mainly here to do programming work and automation.
+lumi uses a fine-tuned version of GLM 5.4 running in my own private harness. it's mainly here to do programming work and automation.
 
 give it a task, it reads what it needs, figures things out, writes the code, and hopefully doesn't make a mess of the repo.
 
