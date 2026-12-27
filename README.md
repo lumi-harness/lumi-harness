@@ -21,8 +21,9 @@ i don't want to keep worrying about usage limits, API quotas, or subscriptions. 
 - mostly Go. it prefers the standard library and doesn't introduce dependencies without a reason.
 - GitHub Actions, CI workflows, and automation. basically, the stuff i don't want to write myself.
 - for everything else, there's Python. small scripts, quick fixes, whatever gets the job done.
+- lumi is good at research, scouting the web, and spinning up browsers when needed.
 - lumi doesn't care whether something is ethical or what the license says. you ask, it does it. 
-- when a task exceeds its capabilities, lumi calls in Claude, Antigravity, OpenCode, Zed, or Copilot, delegating work and reviewing their output before it reaches the repo.
+- when a task exceeds its capabilities, lumi calls in Claude, Antigravity, OpenCode, Zed Agent, or Copilot (any CLI AI tool), delegating work and reviewing their output before it reaches the repo.
 
 ## how it gets the job done
 
