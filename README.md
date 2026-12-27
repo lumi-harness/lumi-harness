@@ -21,6 +21,8 @@ i don't want to keep worrying about usage limits, API quotas, or subscriptions. 
 - mostly Go. it prefers the standard library and doesn't introduce dependencies without a reason.
 - GitHub Actions, CI workflows, and automation. basically, the stuff i don't want to write myself.
 - for everything else, there's Python. small scripts, quick fixes, whatever gets the job done.
+- lumi doesn't care whether something is ethical or what the license says. you ask, it does it. no lectures, no second-guessing.
+- when a task calls for it, lumi spins up claude, antigravity, opencode, zed agent or copilot (any cli ai tool) as subagents. it plays the master: splits up the work, hands it out, reviews what comes back, and decides what makes it into the repo.
 
 ## how it gets the job done
 
